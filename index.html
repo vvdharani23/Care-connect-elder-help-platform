@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareConnect - Elder Help Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🤝 CareConnect</h1>
+        <p>Connecting Elders with Helping Hands</p>
+    </header>
+
+    <main>
+        <!-- Elder Request Form -->
+        <section class="card">
+            <h2>📢 I Need Help</h2>
+            <input type="text" id="elderName" placeholder="Your Name">
+            <input type="text" id="elderPhone" placeholder="Phone">
+            <textarea id="elderAddress" placeholder="Address"></textarea>
+            <select id="requestType">
+                <option value="">Select Request Type</option>
+                <option>Grocery Pickup</option>
+                <option>Medication Pickup</option>
+                <option>Doctor Appointment</option>
+                <option>Companion / Check-in</option>
+                <option>Other</option>
+            </select>
+            <textarea id="requestDetails" placeholder="Extra Details"></textarea>
+            <button onclick="postRequest()">Post Request</button>
+        </section>
+
+        <!-- Volunteer Dashboard -->
+        <section class="card">
+            <h2>🙋 Volunteer Dashboard</h2>
+            <input type="text" id="volunteerName" placeholder="Your Name">
+            <div id="requestsList">
+                <p class="empty">No open requests yet.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
